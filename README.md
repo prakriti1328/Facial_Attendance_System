@@ -5,7 +5,7 @@ This version runs in the browser instead of a Python desktop window.
 ## Setup
 
 ```cmd
-cd "C:\Users\admin\Documents\Codex\2026-05-17\i-want-todevelop-a-facial-recognition"
+cd "file location"
 python -m venv .venv
 .\.venv\Scripts\activate.bat
 python -m pip install -r requirements.txt
